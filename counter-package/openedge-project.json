@@ -1,0 +1,11 @@
+{
+  "oeversion": "12.8",
+  "name": "counter-package",
+  "package_name": "example.counter",
+  "version": "1.0.0",
+  "dependencies": {},
+  "buildPath": [{
+    "path": "src",
+    "type": "source"
+  }]
+}

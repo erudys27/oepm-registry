@@ -1,0 +1,15 @@
+{
+  "name": "calculator-two-package",
+  "version": "1.0.0",
+  "oeversion": "12.8",
+  "package_name": "example.calculatortwo",
+  "dependencies": {
+    "example.greeter": "^2.0.0"
+  },
+  "buildPath": [
+    {
+      "type": "source",
+      "path": "src"
+    }
+  ]
+}

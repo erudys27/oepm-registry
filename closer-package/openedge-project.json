@@ -1,0 +1,13 @@
+{
+  "name": "closer-package",
+  "version": "1.0.0",
+  "oeversion": "12.8",
+  "package_name": "example.closer",
+  "dependencies": {},
+  "buildPath": [
+    {
+      "type": "source",
+      "path": "src"
+    }
+  ]
+}

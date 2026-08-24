@@ -1,0 +1,16 @@
+{
+  "name": "double-calculator-package",
+  "version": "1.0.0",
+  "oeversion": "12.8",
+  "package_name": "example.doubleCalculator",
+  "dependencies": {
+    "example.calculatorone": "^1.0.0",
+    "example.calculatortwo": "^1.0.0"
+  },
+  "buildPath": [
+    {
+      "type": "source",
+      "path": "src"
+    }
+  ]
+}

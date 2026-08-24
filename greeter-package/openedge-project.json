@@ -1,0 +1,14 @@
+{
+  "name": "greeter-package",
+  "version": "1.0.0",
+  "oeversion": "12.8",
+  "package_name": "example.greeter",
+  "package_root": "src",
+  "dependencies": {},
+  "buildPath": [
+    {
+      "type": "source",
+      "path": "src"
+    }
+  ]
+}
